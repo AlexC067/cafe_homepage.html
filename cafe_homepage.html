@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunny Brew Café</title>
+
+  <style>
+    /* CSS VARIABLES  */
+    :root {
+      --primary-color: #8b4513;
+      --accent-color: #f4e1c1;
+      --text-color: #333;
+      --font-family: 'Poppins', sans-serif;
+    }
+
+    /* GENERAL STYLING  */
+    body {
+      margin: 0;
+      font-family: var(--font-family);
+      color: var(--text-color);
+      background-color: #fffdf8;
+    }
+
+    header {
+      background-color: var(--primary-color);
+      color: white;
+      padding: 1em 0;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2em;
+    }
+
+    nav {
+      background-color: var(--accent-color);
+      padding: 0.5em;
+    }
+
+    nav a {
+      color: var(--primary-color);
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    /* Pseudo-class example */
+    nav a:hover {
+      color: #000;
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 2em;
+      text-align: center;
+    }
+
+    section img {
+      width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    ul {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    li {
+      padding: 5px 0;
+    }
+
+    footer {
+      background-color: var(--primary-color);
+      color: white;
+      text-align: center;
+      padding: 1em;
+    }
+
+    /* Example of box model features */
+    .menu {
+      background-color: var(--accent-color);
+      margin: 20px auto;
+      padding: 20px;
+      width: 60%;
+      border-radius: 10px;
+      border: 2px solid var(--primary-color);
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>☕ Sunny Brew Café</h1>
+  </header>
+
+  <nav>
+    <a href="#welcome">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="welcome">
+    <h2>Welcome to Sunny Brew Café</h2>
+    <p>Where every cup is brewed with love and sunshine. Relax, sip, and enjoy your favorite coffee or snack in our cozy atmosphere. Hope you enjoy this elite Cafe experience.</p>
+    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="Cup of coffee">
+  </section>
+
+  <section id="menu" class="menu">
+    <h2>Our Menu</h2>
+    <h3>Drinks</h3>
+    <ul>
+      <li>Espresso</li>
+      <li>Cappuccino</li>
+      <li>Latte</li>
+      <li>Mocha</li>
+    </ul>
+
+    <h3>Snacks</h3>
+    <ul>
+      <li>Muffins</li>
+      <li>Croissants</li>
+      <li>Cookies</li>
+      <li>Sandwiches</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: <a href="mailto:cafe@sunnybrew.com">hello@sunnybrew.com</a></p>
+    <p>Follow us:
+      <a href="https://instagram.com" target="_blank">Instagram</a> |
+      <a href="https://facebook.com" target="_blank">Facebook</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 Sunny Brew Café. All rights reserved.</p>
+  </footer>
+</body>
+</html>
